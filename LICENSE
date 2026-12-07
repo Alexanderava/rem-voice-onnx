@@ -1,0 +1,56 @@
+蕾姆音色模型 · 研究用途非商用许可
+================================
+
+版权声明
+--------
+
+本项目中的模型权重（rem.ckpt、s2G_rem.pth）及其 ONNX 导出产物，是使用
+GPT-SoVITS v2 对《Re:从零开始的异世界生活》角色「蕾姆 / Rem」的日语语音
+切片进行微调得到的衍生模型。
+
+原始训练语音素材（角色台词）的版权归原权利方所有。本项目作者不拥有这些
+语音素材的版权，也不主张对原始角色声音的任何权利。
+
+配套底模来自 Hugging Face 公开模型：
+  - chinese-roberta-wwm-ext-large
+  - chinese-hubert-base
+  - gsv-v2final-pretrained (RVC-Boss/GPT-SoVITS)
+  - fast_langdetect lid.176.bin
+各自许可以原发布方声明为准。GPT-SoVITS 引擎遵循其上游仓库许可。
+
+使用限制
+--------
+
+允许：
+  ✓ 个人学习、研究、非商业性质的实验
+  ✓ 在注明来源的前提下引用、讨论本模型
+
+禁止：
+  ✗ 任何商业用途（包括但不限于付费 TTS 服务、商业游戏/应用内嵌、
+    直播打赏、付费内容制作）
+  ✗ 冒充原角色官方发声，或用于误导、欺诈、骚扰他人
+  ✗ 生成违反法律法规、平台规则或公序良俗的内容
+  ✗ 将角色语音素材单独提取后二次分发或出售
+
+免责声明
+--------
+
+本模型按「现状」提供，不附带任何明示或默示担保。使用者因使用本模型
+产生的任何法律责任，由使用者自行承担。若原权利方提出异议，作者将
+配合下架相关文件。
+
+----
+Rem Voice Model · Research-Only Non-Commercial License
+
+The model weights in this repository are fine-tuned from GPT-SoVITS v2 on
+Japanese speech clips of the character "Rem" from Re:Zero. The original
+voice acting material is copyrighted by its respective rights holders.
+The author of this repository does NOT own those rights.
+
+Permission is granted for personal study, research and non-commercial
+experimentation only. Commercial use, impersonation, fraud, harassment,
+and redistribution of the extracted character voice are strictly prohibited.
+
+THE MODEL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. The user bears
+all legal responsibility arising from its use. Upon request by the rights
+holder, the author will remove the relevant files.

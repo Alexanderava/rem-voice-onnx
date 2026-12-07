@@ -1,0 +1,7 @@
+# Git LFS — only genuinely large binary assets go through LFS.
+# Small json / wav files stay in Git proper so scripts can read them
+# even in a clone that skipped LFS pull.
+*.ckpt filter=lfs diff=lfs merge=lfs -text
+*.pth filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text

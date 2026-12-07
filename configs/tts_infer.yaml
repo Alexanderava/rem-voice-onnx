@@ -1,0 +1,17 @@
+# GPT-SoVITS v2 inference config for Rem voice
+# Paths are relative to the repo root but MUST be absolute when used by api_v2.py.
+# Quick start without the API: see models/onnx/infer_onnx.py
+
+custom:
+  version: v2
+  device: cpu
+  is_half: false
+
+bert_model_name: chinese-roberta-wwm-ext-large.onnx
+bert_model_path: pretrained_models/chinese-roberta-wwm-ext-large
+ssl_model_name: chinese-hubert-base.onnx
+ssl_model_path: pretrained_models/chinese-hubert-base
+vits_model_name: s2G_rem.pth
+vits_model_path: models/s2G_rem.pth
+t2s_model_name: rem.ckpt
+t2s_model_path: models/rem.ckpt
